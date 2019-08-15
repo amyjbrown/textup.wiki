@@ -1,8 +1,17 @@
+# Textup
 Welcome to the textup wiki!
 
 This is my first wiki, so I'm still getting used to it :)
 
-Pages
-* What is Textup
+## Pages
+* [What is Textup?](https://github.com/jonathanabrown/textup/wiki/What-is-Textup%3F)
+* Issues and concerns
 * Textup Roadmap (todo)
-* Textup Documentation (todo)
+* Textup Language Specification(todo)
+* Textup API
+* Textup Examples
+
+### Textup Sample
+_coming soon_
+### Links
+_coming soon_
