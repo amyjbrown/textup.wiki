@@ -4,4 +4,4 @@ Textup is a domain specific language for describing and rendering text in videog
 ## What are Textups goals?
 * Textup is simple - parsing the language shouldn't be very difficult
 * Textup is human readable - the specification should take maybe an afternoon or two to grasp, and any textup file can be read easily
-* Textup libraries are modular - using textup won't require the central logic to live in some textup object or file; simply import and make the appropriate function calls in your library already
+* Textup libraries are modular - using textup won't require the central logic to live in some textup object or file; simply import and make the appropriate function calls in your currently existing application
