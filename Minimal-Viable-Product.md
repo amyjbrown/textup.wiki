@@ -78,25 +78,26 @@ Size:
 What follows is the syntactic and reference grammar for Textup, using EBNF.
 ### Syntactic Grammar
 ```enbf
-File = {Element} EOF;
+File = {Element};
 Element = Literal | Tag;
 Literal = WORD | '\<' | '\>' | '\n';
 
-Tag = '<' Tag-Content '>';
+Tag = '<', Tag-Content, '>';
 Tag-Content = 
 		  Bold-Tag
 		| Italics-Tag
 		| Color-Tag	
-		| Size-Tag
+		| Size-Tag;
 
 Bold-Tag = "b" | "\b";
 Italics-Tag = "i" | "\i";
 
-Color-Tag = "color" '=' (Color-Name | RGB-Tuple) | "\color";
+Color-Tag = "color", '=', (Color-Name | RGB-Tuple) | "\color";
 Color-Name = WORD;
-RGB-Tuple = NUMBER "," NUMBER "," NUMBER;
+RGB-Tuple = NUMBER, ',', NUMBER, ',', NUMBER;
 
-Size-Tag = "size" '=' NUMBER | "\size";
+Size-Tag = "size", '=', NUMBER | "\size";
+
 ```
 
 ### Lexical Grammar
