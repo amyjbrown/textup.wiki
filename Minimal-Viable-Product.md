@@ -74,16 +74,28 @@ Size:
   [{Fallback: Size(12)}, Size(16), Size(12)] <- stacktop
 ```
 
+## Grammar
+What follows is the syntactic and reference grammar for Textup, using EBNF.
+
+```enbf
+
+
+```
+
 ## Tags
 Following is a reference of Tags to be included in the MVP.
 
 Every complex/stack-property will have a following (Complex) in the title, every Boolean will have (Bool)
 
+#### Pop-Tags
+Pop-tags have the form `</property>`, with no other parameters. I list them all below for convenience.
+
+
 ### Color (Complex)
-Syntax:
 * `<color=color-name>` where `color-name` is a string
 * `<color=red,green, blue>` where `red, green, blue` are all integers in the range [0,255]
-* Pop-tag `</color>`
+* `</color>`
+
 This tag will set the font color to be rendered next.
 
 The color names used for `color-name`are To Be Determined, I may use a subset of the HTML builtin-colors.
@@ -91,17 +103,17 @@ The color names used for `color-name`are To Be Determined, I may use a subset of
 _Default Fallback_: Black.
 
 ### Size (Complex)
-Syntax:
 * `<size=number>` where `number` is a positive integer
 * </size>`
+
 Sets the size of the font to be rendered.
 
 _Default Fallback_: Black.
 
 ### Bold (Bool)
-Syntax:
 * `<b>`
 * `</b>`
+
 Sets the boldness of the font.
 
 How this interacts with Italics depends on the font being used.
@@ -109,10 +121,10 @@ How this interacts with Italics depends on the font being used.
 _Default Fallback_: Off.
 
 ### Italics (Bool)
-Syntax:
 * `<i>`
 * `</i>`
 
 How this interacts with Bold depends on the font in question.
 
 _Default Fallback_: Off.
+
