@@ -76,7 +76,7 @@ Size:
 
 ## Grammar
 What follows is the syntactic and reference grammar for Textup, using EBNF.
-
+### Syntactic Grammar
 ```enbf
 File = {Element} EOF;
 Element = Literal | Tag;
@@ -97,6 +97,10 @@ Color-Name = WORD;
 RGB-Tuple = NUMBER "," NUMBER "," NUMBER;
 
 Size-Tag = "size" '=' NUMBER | "\size";
+```
+
+### Lexical Grammar
+```ebnf
 
 ```
 
