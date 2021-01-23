@@ -27,8 +27,12 @@ The library-provided fallbacks should be as follows
 * Italics: Off
 
 
-These will not be user settable properties in the MVP, but I will mention them here for future refernece:
-* Background Color
+These will not be user settable properties in the MVP, but I will mention them here for future reference:
+* Background Color: White
+* Font: System Font or PyGame Font
+* Background-Border: None
+* Background-Image: None
+* Background-Transparency: 256 (Full)
 
 ### Boolean Properties
 A Boolean property is one that only hast wo possible states - one or off. In the MVP, these will be `<b>` and `<i>.
@@ -69,3 +73,46 @@ Color:
 Size:
   [{Fallback: Size(12)}, Size(16), Size(12)] <- stacktop
 ```
+
+## Tags
+Following is a reference of Tags to be included in the MVP.
+
+Every complex/stack-property will have a following (Complex) in the title, every Boolean will have (Bool)
+
+### Color (Complex)
+Syntax:
+* `<color=color-name>` where `color-name` is a string
+* `<color=red,green, blue>` where `red, green, blue` are all integers in the range [0,255]
+* Pop-tag `</color>`
+This tag will set the font color to be rendered next.
+
+The color names used for `color-name`are To Be Determined, I may use a subset of the HTML builtin-colors.
+
+_Default Fallback_: Black.
+
+### Size (Complex)
+Syntax:
+* `<size=number>` where `number` is a positive integer
+* </size>`
+Sets the size of the font to be rendered.
+
+_Default Fallback_: Black.
+
+### Bold (Bool)
+Syntax:
+* `<b>`
+* `</b>`
+Sets the boldness of the font.
+
+How this interacts with Italics depends on the font being used.
+
+_Default Fallback_: Off.
+
+### Italics (Bool)
+Syntax:
+* `<i>`
+* `</i>`
+
+How this interacts with Bold depends on the font in question.
+
+_Default Fallback_: Off.
