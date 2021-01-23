@@ -97,8 +97,9 @@ Color-Name = WORD;
 RGB-Tuple = NUMBER, ',', NUMBER, ',', NUMBER;
 
 Size-Tag = "size", '=', NUMBER | "\size";
-
 ```
+![Textup Railroad Diagram](https://raw.githubusercontent.com/amyjbrown/textup/master/textup.svg)
+
 
 ### Lexical Grammar
 ```ebnf
