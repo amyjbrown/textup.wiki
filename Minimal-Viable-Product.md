@@ -80,7 +80,7 @@ What follows is the syntactic and reference grammar for Textup, using EBNF.
 ```enbf
 File = {Element};
 Element = Literal | Tag;
-Literal = WORD | '\<' | '\>' | '\n';
+Literal = WORD | '\<' | '\>' | LINEBREAK;
 
 Tag = '<', Tag-Content, '>';
 Tag-Content = 
@@ -98,12 +98,12 @@ RGB-Tuple = NUMBER, ',', NUMBER, ',', NUMBER;
 
 Size-Tag = "size", '=', NUMBER | "\size";
 ```
-![Textup Railroad Diagram](https://raw.githubusercontent.com/amyjbrown/textup/master/textup.svg)
-
-
 ### Lexical Grammar
-```ebnf
-
+The following uses ABNF, because of some predefined rules. 
+```abnf
+WORD = *VHCAR
+NUMBER = *DIGIT ['.' *DIGIT]
+LINEBREAK = [CR] LF
 ```
 
 ## Tags
